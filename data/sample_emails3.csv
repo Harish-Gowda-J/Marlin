@@ -1,0 +1,41 @@
+email_text,label
+"Subject: Team lunch next Thursday\nHi team, I booked the conference room for lunch next Thursday at noon. Please reply with dietary requirements.",safe
+"Subject: Your account is suspended\nAction required immediately. Verify your Office 365 password at http://198.51.100.42/secure-login to avoid account closure.",phishing
+"Subject: Weekly project update\nThe sprint board and meeting notes are available in the internal workspace. No action is needed today.",safe
+"Subject: Invoice payment overdue\nYour payment is overdue. Open http://bit.ly/secure-payment-now and enter your bank account details within 24 hours.",phishing
+"Subject: Receipt for your purchase\nThanks for your order. Your receipt is attached to this email and no login is required.",safe
+"Subject: Verify your mailbox now\nWe detected unusual activity. Sign in immediately at https://xn--microsft-3we.example/verify to keep your mailbox active.",phishing
+"Subject: Office closed Friday\nThe office will be closed on Friday for maintenance. Regular service resumes Monday.",safe
+"Subject: Final notice: password expires today\nFINAL NOTICE! Your password will expire today. Click www.account-security.top/reset and confirm your credentials.",phishing
+"Subject: Meeting agenda\nAttached is the agenda for the design review. Join using the calendar invitation already sent by the organizer.",safe
+"Subject: Shared document requires review\nA document is waiting for you. Review it now at http://tinyurl.com/document-auth and log in with your corporate email.",phishing
+"Subject: Policy handbook updated\nThe updated employee handbook is published on the company intranet. Please read the travel policy before your next trip.",safe
+"Subject: Unusual sign-in attempt\nWe blocked an unusual sign-in. Confirm your identity at http://203.0.113.55/microsoft/validation?session=84934.",phishing
+"Subject: Delivery scheduled\nYour package is scheduled for delivery tomorrow between 10 AM and 2 PM. You can track it using the retailer application.",safe
+"Subject: Payroll direct deposit confirmation\nUpdate your direct deposit information immediately at https://payroll-check.zip/update or your salary will be delayed.",phishing
+"Subject: Welcome to the analytics newsletter\nThis month's newsletter covers dashboard accessibility and data retention guidance.",safe
+"Subject: Security alert from IT\nURGENT: We need you to validate your VPN account. Visit http://login.company-support.xyz/auth and provide your username and password.",phishing
+"Subject: Training reminder\nYour annual security training is due next month. The official learning portal link is in the HR dashboard.",safe
+"Subject: Refund pending\nYou have a refund waiting. Complete the form at http://refund-center.click/claim and submit your card number to release payment.",phishing
+"Subject: Thank you for attending\nThank you for attending the webinar. The recording will be shared with registered attendees next week.",safe
+"Subject: Required email revalidation\n<form action='http://mail-verify.work/login'>Enter your webmail password to prevent deactivation.</form>",phishing
+"Subject: Software release notes\nVersion 4.2 improves report exports and fixes a timeout in the account settings page.",safe
+"Subject: Your cloud files will be deleted\nWe cannot renew your storage. Login at https://storage-check.gq/renew?user=employee@example.com to avoid deletion.",phishing
+"Subject: Facilities notice\nThe west elevator will be unavailable on Wednesday morning while technicians replace a door sensor.",safe
+"Subject: Wire transfer request\nPlease process this confidential wire transfer today. Use https://transfer-confirmation.mov/session to validate the banking token.",phishing
+"Subject: Customer success survey\nWe would appreciate feedback on your support experience. The survey asks only about service quality.",safe
+"Subject: Account verification required\nDear user, your PayPal account has been limited. Restore access at http://paypal.verify-account.country/secure.",phishing
+"Subject: Quarterly town hall\nThe CEO will host a town hall on Tuesday. Submit questions through the normal employee portal.",safe
+"Subject: Antivirus subscription renewal\nYour protection has expired! Renew NOW at http://anti-virus-renewal.stream/pay and provide payment details.",phishing
+"Subject: Cafeteria menu\nThe cafeteria menu for the week includes vegetarian curry on Tuesday and pasta on Thursday.",safe
+"Subject: File shared with you\nA secure file has been shared. Go to http://fileshare-auth.download/open and sign in to view it.",phishing
+"Subject: Benefits enrollment window\nBenefits enrollment begins October 1. Review plan choices through the official HR portal.",safe
+"Subject: Confirm account information\nWe need to confirm your identity. Use http://198.51.100.9/confirm?email=user@example.com and enter your password.",phishing
+"Subject: Project milestone completed\nThe migration milestone is complete. Congratulations to everyone who helped test the release.",safe
+"Subject: Immediate action required\nYour Google Workspace quota is full. Click https://google-drive-upgrade.top/login to keep receiving messages.",phishing
+"Subject: New parking procedure\nStarting Monday, visitors should register their vehicle at the reception desk before using the garage.",safe
+"Subject: Important Docusign document\nYou have a document awaiting signature. Access it at http://docusign-secure-login.xyz/signin immediately.",phishing
+"Subject: Vendor contract renewal\nLegal has uploaded the revised vendor contract to the approved procurement system for review.",safe
+"Subject: Bank security message\nYour online banking profile has been locked. Reset it at http://banking-alert.click/unlock with your account number.",phishing
+"Subject: Printer maintenance\nIT will update printer firmware overnight. Printing may be unavailable from 11 PM to midnight.",safe
+"Subject: Email quota alert\nYour email storage is 99 percent full. Verify your mailbox at http://mailbox-upgrade.work/ to prevent suspension.",phishing
